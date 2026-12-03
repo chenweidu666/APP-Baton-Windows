@@ -7,7 +7,8 @@ if (-not $Target) {
 if (-not (Test-Path $Target)) {
     $Target = $env:USERPROFILE
 }
-$exe = (Get-Command cursor -ErrorAction SilentlyContinue)?.Source
+$cursorCmd = Get-Command cursor -ErrorAction SilentlyContinue
+$exe = if ($cursorCmd) { $cursorCmd.Source } else { $null }
 if (-not $exe) {
     $exe = Join-Path $env:LOCALAPPDATA "Programs\cursor\Cursor.exe"
 }

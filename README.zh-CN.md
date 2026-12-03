@@ -17,11 +17,11 @@ Linux 版默认走小米 MiMo；**Windows 版不写 MiMo**，只认 DeepSeek。
 ```powershell
 git clone https://github.com/chenweidu666/APP-Baton-Windows.git
 cd APP-Baton-Windows
-pip install -e ".[dev]"
-# 密钥只写本机 %USERPROFILE%\.config\baton-win\cloud-asr.json（不进 git）
-.\install.ps1
-python scripts\cloud-asr-health.py
+.\install.ps1 -SkipConfig   # 若已有 cloud-asr.json 则保留
+.\scripts\cloud-asr-health.ps1
 ```
+
+本机若无系统 `python`，`install.ps1` 会通过 `Invoke-BatonPython.ps1` 尝试 **DeepSeek Harness** 捆绑的 Python。
 
 环境变量（任选其一）：
 

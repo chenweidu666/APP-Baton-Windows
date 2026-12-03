@@ -2,6 +2,8 @@
 .env
 system/cloud-asr.json
 __pycache__/
+**/__pycache__/
+*.pyc
 *.pyc
 .venv/
 venv/

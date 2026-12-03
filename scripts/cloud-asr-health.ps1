@@ -2,5 +2,7 @@
 $ErrorActionPreference = "Stop"
 $Root = Split-Path $PSScriptRoot -Parent
 Set-Location $Root
-python (Join-Path $PSScriptRoot "cloud-asr-health.py") @args
+$invoke = Join-Path $PSScriptRoot "Invoke-BatonPython.ps1"
+$health = Join-Path $PSScriptRoot "cloud-asr-health.py"
+powershell -NoProfile -ExecutionPolicy Bypass -File $invoke $health @args
 exit $LASTEXITCODE
