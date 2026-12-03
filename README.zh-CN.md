@@ -2,7 +2,7 @@
 
 # Baton Mi · Windows（G83 本机）
 
-在 [APP-Baton](https://github.com/chenweidu666/APP-Baton-Linux)（Linux / GNOME）之外的本机 Windows 分支。
+在 [APP-Baton-Linux](https://github.com/chenweidu666/APP-Baton-Linux)（Linux / GNOME）之外的本机 Windows 分支。
 
 | 项目 | 说明 |
 |------|------|
@@ -49,5 +49,5 @@ cd APP-Baton-Windows
 
 ## 相关
 
-- Linux 真源与完整文档：[APP-Baton](https://github.com/chenweidu666/APP-Baton-Linux)
+- Linux 真源与完整文档：[APP-Baton-Linux](https://github.com/chenweidu666/APP-Baton-Linux)
 - DeepSeek ASR 文档：<https://api-docs.deepseek.com/guides/asr/>
