@@ -1,0 +1,24 @@
+{
+  "provider": "deepseek",
+  "protocol": "deepseek-tools-asr",
+  "base_url": "https://api.deepseek.com",
+  "chat_base_url": "https://api.deepseek.com/v1",
+  "asr_url": "https://api.deepseek.com/v1/tools/asr",
+  "model": "deepseek-asr",
+  "language": "auto",
+  "timeout_seconds": 60,
+  "api_key": "sk-把密钥填在这里",
+  "normalize": {
+    "enabled": true,
+    "target_rms_dbfs": -16,
+    "peak_ceiling_dbfs": -2
+  },
+  "cleanup": {
+    "enabled": false,
+    "model": "deepseek-chat",
+    "timeout_seconds": 30,
+    "max_completion_tokens": 1024,
+    "temperature": 0.2,
+    "min_chars": 0
+  }
+}

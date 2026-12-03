@@ -1,0 +1,16 @@
+# 本机密钥与状态
+.env
+system/cloud-asr.json
+__pycache__/
+*.pyc
+.venv/
+venv/
+*.bak
+~*
+.DS_Store
+
+# Flutter（后续托盘应用）
+app/build/
+app/.dart_tool/
+app/.flutter-plugins*
+app/windows/flutter/ephemeral/
